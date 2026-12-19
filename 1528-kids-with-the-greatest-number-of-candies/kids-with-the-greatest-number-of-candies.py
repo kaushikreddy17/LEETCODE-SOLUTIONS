@@ -2,6 +2,8 @@ class Solution:
     def kidsWithCandies(self, candies: list[int], extraCandies: int) -> list[bool]:
         ans=[]
         for i in candies:
-            ans.append(i+extraCandies>=max(candies))
+            if i+extraCandies>=max(candies):
+                ans.append(True)
+            else :
+                ans.append(False)
         return ans
-             
