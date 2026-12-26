@@ -1,9 +1,12 @@
+
 class Solution:
-    def runningSum(self, nums: list[int]) -> list[int]:
-        s=[]
-        a=0
-        for i in nums:
-            a=a+i
-            s.append(a)
-            
-        return s
+    def runningSum(self, nums: List[int]) -> List[int]:
+        n = len(nums)
+        ans = []
+        ans. append (nums [0] )
+
+        for i in range(1,n):
+            x = ans[i-1] + nums [i]
+            ans. append (x)
+
+        return ans
