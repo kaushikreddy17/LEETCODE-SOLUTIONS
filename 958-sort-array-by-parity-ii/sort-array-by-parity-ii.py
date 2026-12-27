@@ -1,14 +1,13 @@
 class Solution:
-    def sortArrayByParityII(self, nums: List[int]) -> List[int]:
-        even = []
-        odd = []
-        lst=[]
-        for i in range(len(nums)):
-            if nums[i]%2 == 0:
-                even.append(nums[i])
-            else:
-                odd.append(nums[i])
-        for i in range(len(even)):
-            lst.append(even[i])
-            lst.append(odd[i])
-        return lst
+    def sortArrayByParityII(self, nums: list[int]) -> list[int]:
+        s = 0
+        n = len(nums)
+
+        for i in range(n):
+            if nums[i] % 2 == 0 and i % 2 != 0:
+                while nums[s] % 2 == 0:
+                    s += 2
+
+                nums[i], nums[s] = nums[s], nums[i]
+
+        return nums
