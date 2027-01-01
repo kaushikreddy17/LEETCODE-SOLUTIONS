@@ -1,11 +1,10 @@
 class Solution:
     def finalString(self, s: str) -> str:
-        r=list(s)
-        ans=[]
-        for letters in range(len(r)):
-            if r[letters]=="i":
-                ans.reverse()
+        res = []
+        for ch in s:
+            if ch == 'i':
+                res.reverse()
             else:
-                ans.append(r[letters])
-
-        return "".join(ans)
+                res.append(ch)
+        return "".join(res)
+        
